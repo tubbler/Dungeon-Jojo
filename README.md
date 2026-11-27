@@ -1,10 +1,17 @@
-Dungeon Jojo:
-Dungeon Jojo is a 2D wave-survival game my team made at DigiPen using C and CProcessing. You pick a weapon and fight through waves of enemies. I built the in-game guide that explains what the potions do.
-Making the potions easier to understand:
-Players needed a place to look up what each potion does before a fight. I added a page you can open from the Controls menu and put all three potion icons beside their descriptions. I also added a short sound when you select the guide. That gives players a single place to compare the potions before they play. Potion guide commit[https://github.com/diyaseal/Dungeon-Jojo/commit/51e53f3] · Menu audio commit
-[https://github.com/diyaseal/Dungeon-Jojo/commit/9b8a870]
+# Dungeon Dojo
 
-Try it:
-From Controls, open the potion guide. The selection sound should play, and you should see three potion icons with their descriptions.
+Dungeon Dojo is a 2D arena wave-survival game built by our team at DigiPen Singapore using C and CProcessing.
 
-On Windows, open [Project1.sln](Team%20Project/Project1.sln) in Visual Studio and select an x64 build configuration. Keep the Assets and Extern folders alongside the solution. The guide is in [potion.c](Team%20Project/Project1/potion.c).
+## My Contributions
+* **Wall & Obstacle Collision:** Set up wall collision handling between players, enemies, and arena boundaries so movement and combat stay contained within playable areas.
+  * *Relevant commit / file:* https://github.com/tubbler/Dungeon-Jojo/commit/013a22f21befe50d7a8f1df369ead62e43dfe719
+* **Level Progression:** Implemented stage progression logic so players advance to the next level once the current stage's objective/wave is cleared.
+  * *Relevant commit / file:* https://github.com/tubbler/Dungeon-Jojo/commit/837d1deeca54999e950af04dd43f5416b29a0105
+
+## Team Context
+Developed collaboratively with teammates (`diyaseal`, `joremeowfaso`, `cjoraye`, and 'elizabeth_neo') as an academic C/CProcessing project.
+
+## How to Run (Windows)
+1. Open `Project1.sln` in Visual Studio.
+2. Select an **x64** build configuration.
+3. Keep the `Assets` and `Extern` folders alongside the solution and run.
